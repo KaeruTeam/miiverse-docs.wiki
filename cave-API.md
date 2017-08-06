@@ -103,6 +103,14 @@ use generally not known
 
 - `snd_playBgm(label)` - play (predefined) background music
 
+### Software Keyboard
+
+Both functions return the text entered into the keyboard after the user is done
+
+- `swkbd_callFullKeyboard(text, maxLength, minLength, isMonospace, isMultiline, isConvertible)`
+
+- `swkbd_callFullKeyboardWithGuide(text, maxLength, minLength, isMonospace, isMultiline, isConvertible, guide)`
+
 ### Image capture
 
 - `capture_getLowerImage()`
