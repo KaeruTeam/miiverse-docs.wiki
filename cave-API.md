@@ -36,7 +36,10 @@ TODO: document buttonType values
 
 ### Error Screen
 
-- `error_callFreeErrorViewer(errorCode, errorMessage)` - shows a scary-looking error screen
+- `error_callErrorViewer(errorCode)` - shows a scary-looking error screen in the system error applet
+-- Example: `cave.error_callErrorViewer(20102)` - shows the error code 002-0102 (it is zero-padded to seven digits) and the accompanying system message for that code
+- `error_callFreeErrorViewer(errorCode, errorMessage)` - shows a scary-looking error screen with a custom message
+-- Example: `cave.error_callFreeErrorViewer(20102, "You have been banned")` - shows the error code 002-0102 with the message "You have been banned"
 
 ### Transitions
 
@@ -84,9 +87,9 @@ use generally not known
 
 ### Dialog
 
-- `dialog_oneButton(title, message, buttonText)`
+- `dialog_oneButton(title, message, buttonText)` - shows a dialog box with one button
 
-- `dialog_twoButton(title, message, button1Text, button2Text)`
+- `dialog_twoButton(title, message, button1Text, button2Text)` - shows a dialog box with two buttons
 
 ### Mii
 
