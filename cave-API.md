@@ -20,6 +20,20 @@
 
 - `toolbar_setWideButtonMessage(message)`
 
+*These were also found in the code.bin, but are untested:*
+
+- `toolbar_setToolbarCallback()`
+
+- `toolbar_getButtonType()`
+
+- `toolbar_setVisible()`
+
+- `toolbar_enableBackBtnKeyAnim()`
+
+- `toolbar_executeBackBtnAnim()`
+
+- `toolbar_executeBackBtnAnim()`
+
 `buttonType` values:
 
 ```
@@ -44,6 +58,16 @@ BACK_KEY: 99
 - `memo_getImageBmp()` - returns drawing as base64 encoded BMP image
 
 - `memo_getImageRawTga()` - presumably the same but TGA
+
+*These were also found in the code.bin, but are untested:*
+
+- `memo_setImageBmp()`
+
+- `memo_setImageRawTga()`
+
+- `memo_getImageZipTga()`
+
+- `memo_setImageZipTga()`
 
 ### Error Screen
 
@@ -74,9 +98,11 @@ use generally not known
 
 - `ls_setGuestModeLaunched(bool)` - unsure what this does?
 
-- `ls_canUseCachedServiceToken()` - returns item key `custk`?
+- `ls_hasGuestModeLaunched()`
 
-- `ls_setCanUseCachedServiceToken(bool)` - sets item key `custk`
+- `ls_setCanUseCachedServiceToken(bool)` - sets item key `custk`?
+
+- `ls_canUseCachedServiceToken()` - returns item key `custk`?
 
 ### localStorage
 
@@ -102,11 +128,25 @@ use generally not known
 
 - `dialog_twoButton(title, message, button1Text, button2Text)` - shows a dialog box with two buttons
 
+*These were also found in the code.bin, but are untested:*
+
+- `dialog_oneButtonAlignL()`
+
+- `dialog_twoButtonAlignL()`
+
+- `dialog_hint()`
+
+- `dialog_beginWait()`
+
+- `dialog_endWait()`
+
 ### Mii
 
 - `mii_getIconBase64(expression)` - return mii image as a base64 encoded PNG; unsure what `expression` does
 
 - `mii_getName()` - returns mii name
+
+- `mii_isRegistered()`
 
 ### Sound
 
@@ -191,15 +231,47 @@ BGM_CAVE_SYOKAI
 BGM_CAVE_SYOKAI2
 ```
 
+- `snd_stopBgm()`
+
+- `snd_changeScene()`
+
 ### Software Keyboard
 
-Both functions return the text entered into the keyboard after the user is done
+Both functions return the text entered into the keyboard after the user is done"
 
 - `swkbd_callFullKeyboard(text, maxLength, minLength, isMonospace, isMultiline, isConvertible)`
 
 - `swkbd_callFullKeyboardWithGuide(text, maxLength, minLength, isMonospace, isMultiline, isConvertible, guide)`
 
-### Image capture
+*These were also found in the code.bin, but are untested:*
+
+- `swkbd_callNumberKeyboard()`
+
+- `swkbd_callNumberKeyboardWithGuide()`
+
+- `swkbd_callAlphanumericKeyboard()`
+
+- `swkbd_callAlphanumericKeyboardWithGuide()`
+
+- `swkbd_callAccountIdKeyboard()`
+
+- `swkbd_callAccountIdKeyboardWithGuide()`
+
+- `swkbd_callPasswordKeyboard()`
+
+- `swkbd_callPasswordKeyboardWithGuide()`
+
+- `swkbd_callEmailKeyboard()`
+
+- `swkbd_callEmailKeyboardWithGuide()`
+
+- `swkbd_callPassnumberKeyboard()`
+
+- `swkbd_callPassnumberKeyboardWithGuide()`
+
+- `swkbd_callPinKeyboard()`
+
+### Image Capture
 
 - `capture_getLowerImage()`
 
@@ -223,4 +295,116 @@ Both functions return the text entered into the keyboard after the user is done
 
 - `capture_isEnabledEx(screen)`
 
-there's more to do
+### Image Viewer
+
+- `viewer_base64jpeg()`
+
+- `viewer_setStartingCallback()`
+
+- `viewer_resetStartingCallback()`
+
+- `viewer_setOnCloseCallback()`
+
+- `viewer_resetOnCloseCallback()`
+
+### Browser API
+
+- `brw_scrollImmediately()`
+
+- `brw_getScrollTopX()`
+
+- `brw_getScrollTopY()`
+
+- `brw_isOnline()`
+
+- `brw_notifyPageMoving()`
+
+- `brw_notifyPageMovingEx()`
+
+- `brw_beginAtomicSave()`
+
+- `brw_endAtomicSave()`
+
+### Config API
+
+- `cfg_getCountryName()`
+
+- `cfg_getCountry()`
+
+- `cfg_getCountryCode()`
+
+- `cfg_getRegionCode()`
+
+- `cfg_getLanguageCode()`
+
+### OLV API
+
+- `olv_getParameterPack()`
+
+- `olv_getStartUrl()`
+
+- `olv_getNotificationUrl()`
+
+### Spotpass API
+
+- `boss_regist()`
+
+- `boss_registEx()`
+
+- `boss_unregist()`
+
+- `boss_isRegisted()`
+
+- `boss_clearNewArrival()`
+
+### Play Log API
+
+- `plog_getPlayTitlesFilteredByPlayTime(minutes)` - returns a JSON string, containing app IDs
+
+### SAP API
+
+Not actually sure what this does
+
+- `sap_exists()`
+
+- `sap_programId()`
+
+- `sap_shortTitle()`
+
+- `sap_longTitle()`
+
+- `sap_publisher()`
+
+- `sap_smallIconPng()`
+
+- `sap_largeIconPng()`
+
+- `sap_close()`
+
+### Misc
+
+- `requestGc()`
+
+- `sendMouseClick()`
+
+- `exitApp()`
+
+- `home_setEnabled(bool)` - enable / disable the home button
+
+- `isAct()`
+
+- `isOlv()`
+
+- `suppressConnectionDialog()`
+
+- `getLocalTime()`
+
+- `getLocalTimeSeconds()`
+
+- `getNetworkTime()`
+
+- `convertTimeToString()`
+
+- `convertTimeToSeconds()`
+
+TODO: `jump_`, `history_` and more
