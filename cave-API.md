@@ -32,8 +32,6 @@
 
 - `toolbar_executeBackBtnAnim()`
 
-- `toolbar_executeBackBtnAnim()`
-
 `buttonType` values:
 
 ```
@@ -406,5 +404,15 @@ Not actually sure what this does
 - `convertTimeToString()`
 
 - `convertTimeToSeconds()`
+
+- `effect_scrollGuide()`
+
+- `effect_setScrollGuideOffsetPos()`
+
+- `key_enableKeyAssignedFunc()`
+
+- `select_setClosingCallback()`
+
+- `select_resetClosingCallback()`
 
 TODO: `jump_`, `history_` and more
