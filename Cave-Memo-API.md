@@ -16,6 +16,8 @@ These methods are part of the [`cave` JavaScript  API](https://github.com/KaeruT
 
 #### `memo_getImageBmp`
 
+* **Returns:** `{String}`
+
 * **Usage:**
 
     Returns the drawing as base64 encoded BMP image.
@@ -24,13 +26,15 @@ These methods are part of the [`cave` JavaScript  API](https://github.com/KaeruT
 
 * **Arguments:**
      
-    * {String} base64Bmp
+    * `{String}` base64Bmp
 
 * **Usage:**
 
     Set the drawing image from a base 64 encoded bitmap.
 
 #### `memo_getImageRawTga`
+
+* **Returns:** `{String}`
 
 * **Usage:**
 
@@ -40,7 +44,7 @@ These methods are part of the [`cave` JavaScript  API](https://github.com/KaeruT
 
 * **Arguments:**
      
-    * {String} base64Tga
+    * `{String}` base64Tga
 
 * **Usage:**
 
@@ -48,6 +52,8 @@ These methods are part of the [`cave` JavaScript  API](https://github.com/KaeruT
 
 
 #### `memo_getImageZipTga`
+
+* **Returns:** `{String}`
 
 * **Usage:**
 
@@ -57,13 +63,15 @@ These methods are part of the [`cave` JavaScript  API](https://github.com/KaeruT
 
 * **Arguments:**
      
-    * {String} base64ZipTga
+    * `{String}` base64ZipTga
 
 * **Usage:**
 
     (untested) Set the drawing image from a base 64 encoded compressed TGA image.
 
 #### `memo_hasValidImage`
+
+* **Returns:** `{Boolean}`
 
 * **Usage:**
 
