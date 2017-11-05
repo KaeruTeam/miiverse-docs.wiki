@@ -2,6 +2,8 @@ These methods are part of the [`cave` JavaScript  API](https://github.com/KaeruT
 
 Towards the bottom of this page there is a list of *possible* sound effect and bgm keys. Please do note that these were found by scanning through the Miiverse app's code, and as such some may not be exposed to the sound API because they're only used internally.
 
+Sound effects and BGMs appear to be interchangable, so it is possible to play a sound effect using `snd_playBgm` for example. However, only one sound at a time can be played using `snd_playBgm` - the currently playing sound is cut off when a new sound is played. `snd_playSe` does not exhibit this behaviour.
+
 ### Methods
 
 #### `snd_playSe`
