@@ -62,4 +62,4 @@ These methods are part of the [`cave` JavaScript  API](https://github.com/KaeruT
 
 * **Usage:**
 
-    Close the suspended app.
+    Close the suspended app. (Does not ask for user confirmation)
