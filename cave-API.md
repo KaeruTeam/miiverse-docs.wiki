@@ -120,6 +120,8 @@ use generally not known
 
 - `lls_getPath(key)` - seems to return .jpeg image paths for something
 
+note: it may be possible to use `file://lls` as a local file store
+
 ### Dialog
 
 - `dialog_oneButton(title, message, buttonText)` - shows a dialog box with one button
